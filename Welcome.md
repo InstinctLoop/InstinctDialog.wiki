@@ -1,8 +1,11 @@
 # Welcome!
 Hello user, and welcome to the documentation of InstinctDialog.
 
-# Downloading
+# Downloading the Docs
 To download the documentation, simply copy the link under "Clone this wiki locally" (Underneath the Pages list) and use your favorite git client to clone the wiki to your system.
+
+# Downloading the Engine
+Just go to the releases tab of the repository and choose the most appropriate download.
 
 # About
 InstinctDialog (aka GameMaker Dialoge Engine [GMDE]) is a free dialog system built from the ground up for GameMaker Studio 2. (We will eventually have a version for 1.4, but GMS 2 is our main priority)
